@@ -1,0 +1,4 @@
+Model,Validation ROC-AUC,Accuracy,Precision,Recall,F1,ROC-AUC
+Logistic Regression,0.809,0.714,0.318,0.76,0.448,0.811
+Random Forest,0.814,0.723,0.326,0.761,0.456,0.816
+XGBoost,0.817,0.704,0.315,0.795,0.451,0.819
